@@ -1,0 +1,39 @@
+name: Something went wrong
+description: Tell me what happened and I'll look into it.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**This page is public.** Please leave out account numbers, balances and order sizes, also in screenshots."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you see?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      placeholder: "3.0"
+  - type: checkboxes
+    id: platform
+    attributes:
+      label: Which platform were you trading on?
+      options:
+        - label: NinjaTrader 8
+        - label: thinkorswim
+        - label: Lightspeed Trader
+        - label: Something else
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you send it
+      options:
+        - label: There are no account numbers or balances in this report.
+          required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask for beta access
+    url: https://nehpets.ai/kip/#beta
+    about: There's a short form on nehpets.ai.
+  - name: Ask a question
+    url: https://nehpets.ai/kip/#questions
+    about: Straight answers about platforms, privacy, price and dates.
